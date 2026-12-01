@@ -1,0 +1,4 @@
+(executable
+ (public_name AoC_2026_ocaml)
+ (name main)
+ (libraries AoC_2026_ocaml))
